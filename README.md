@@ -1,0 +1,2 @@
+# qaraqalpaq-sozlik# qaraqalpaqsozlik
+# qaraqalpaqsozlik
